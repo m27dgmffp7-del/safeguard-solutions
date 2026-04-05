@@ -1,0 +1,279 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --primary-red: #b61313;    
+    --secondary-blue: #092035; 
+    --dark-grey: #979797;      
+    --light-grey: #f4f4f4;     
+    --text-color: #333333;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--white);
+}
+
+/* =========================================
+   2. NAVIGATION
+   ========================================= */
+header {
+    background-color: var(--dark-grey);
+    padding: 1rem 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 3px solid var(--primary-red);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--white);
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--primary-red);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary-red);
+}
+
+/* =========================================
+   3. HOME PAGE 
+   ========================================= */
+.hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('../images/hero-bg.jpg') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.primary-cta {
+    background-color: var(--primary-red);
+    color: var(--white);
+}
+
+.secondary-cta {
+    background-color: var(--secondary-blue);
+    color: var(--white);
+    margin-top: 20px;
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.1);
+}
+
+/* =========================================
+   4. SERVICES PAGE
+   ========================================= */
+.services-section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.service-card {
+    background: var(--light-grey);
+    padding: 20px;
+    border-radius: 10px;
+    border-bottom: 4px solid var(--secondary-blue);
+    transition: box-shadow 0.3s;
+}
+
+.service-card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.service-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* =========================================
+   5. ABOUT US PAGE 
+   ========================================= */
+.about-content {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.team-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.team-member {
+    text-align: center;
+    width: 250px;
+}
+
+.team-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid var(--primary-red);
+    margin-bottom: 10px;
+}
+
+/* =========================================
+   6. CONTACT PAGE 
+   ========================================= */
+/* Contact Page Specifics */
+.contact-hero {
+    background: var(--dark-grey);
+    color: var(--white);
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1200px;
+    margin: -40px auto 60px; /* Overlap effect for hero */
+    padding: 0 20px;
+}
+
+.contact-info-panel, .contact-form-panel {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    flex: 1;
+    min-width: 320px;
+}
+
+.info-card {
+    margin-bottom: 25px;
+    border-left: 4px solid var(--primary-red);
+    padding-left: 15px;
+}
+
+.info-card i {
+    color: var(--primary-red);
+    margin-right: 10px;
+}
+
+#map-placeholder {
+    height: 200px;
+    background: #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    border: 2px dashed #ccc;
+    margin-top: 20px;
+}
+
+/* Advanced Form Layout */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group { margin-bottom: 20px; }
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--secondary-blue);
+    box-shadow: 0 0 5px rgba(51, 122, 183, 0.2);
+}
+
+.error-msg {
+    color: var(--primary-red);
+    font-size: 0.8rem;
+    font-weight: bold;
+    display: block;
+    margin-top: 5px;
+}
+
+#successMessage {
+    margin-top: 20px;
+    padding: 20px;
+    background: #dff0d8;
+    color: #3c763d;
+    border-radius: 5px;
+    border-left: 5px solid #3c763d;
+}
+
+.hidden { display: none; }
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .form-grid { grid-template-columns: 1fr; }
+    .contact-container { margin-top: 20px; }
+}

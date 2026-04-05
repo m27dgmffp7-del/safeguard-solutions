@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Safeguard Solutions</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar" aria-label="Global">
+            <div class="logo">SAFEGUARD<span>SOLUTIONS</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutus.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contactus.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contact-hero">
+        <h1>Connect with Our Security Experts</h1>
+        <p>Ready to secure your perimeter? Let's discuss your project requirements.</p>
+    </main>
+
+    <div class="contact-container">
+        <section class="contact-info-panel">
+            <div class="info-card">
+                <h3><i class="fas fa-map-marker-alt"></i> Headquarters</h3>
+                <p>Mille Fleurs, 23 Maraval Road, Port of Spain,<br>Trinidad and Tobago</p>
+            </div>
+            <div class="info-card">
+                <h3><i class="fas fa-clock"></i> Operating Hours</h3>
+                <p>Monday - Friday: 8:00 AM - 4:30 PM<br>Saturday: By Appointment Only</p>
+            </div>
+            <div class="info-card">
+                <h3><i class="fas fa-phone-shield"></i> Direct Lines</h3>
+                <p>Office: (868) 555-SAFE<br>Emergency: (868) 777-GUARD</p>
+            </div>
+            <div id="map-placeholder">
+                <p><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3920.8552453005764!2d-61.51692116298218!3d10.668341951419503!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c36087475bfc84b%3A0xb2d80c9b00c5771!2sMille%20Fleurs%2C%2023%20Maraval%20Road%2C%20Port%20of%20Spain!5e0!3m2!1sen!2stt!4v1775382157187!5m2!1sen!2stt" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></p>
+        </section>
+
+        <section class="contact-form-panel">
+            <form id="safeguardForm" novalidate>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" placeholder="John Doe">
+                        <span class="error-msg" id="nameError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" placeholder="j.doe@company.com">
+                        <span class="error-msg" id="emailError"></span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Contact Number *</label>
+                    <input type="tel" id="phone" placeholder="868-000-0000">
+                    <span class="error-msg" id="phoneError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="serviceInterest">Primary Security Concern</label>
+                    <select id="serviceInterest">
+                        <option value="">-- Select Interest --</option>
+                        <option value="residential">Residential Perimeter</option>
+                        <option value="industrial">Industrial Infrastructure</option>
+                        <option value="tech">Surveillance & Deployment</option>
+                        <option value="maintenance">Maintenance Contract</option>
+                    </select>
+                    <span class="error-msg" id="serviceError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Project Details / Message</label>
+                    <textarea id="message" rows="5" placeholder="Briefly describe your security needs..."></textarea>
+                </div>
+
+                <button type="submit" class="cta-button primary" id="submitBtn">
+                    Submit Consultation Request <i class="fas fa-paper-plane"></i>
+                </button>
+                
+                <div id="successMessage" class="hidden">
+                    <h4><i class="fas fa-check-circle"></i> Submission Received!</h4>
+                    <p>A specialist will contact you within 1 business day.</p>
+                </div>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Safeguard Solutions. Built for INFO 0211 Progress Assessment.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
